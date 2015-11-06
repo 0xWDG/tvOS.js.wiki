@@ -46,5 +46,5 @@
 
 ### Discussion
 
-Go to: [issues/1](https://github.com/wesdegroot/tvOS.js/issues/1) (#1)
+Go to: [issues/1](https://github.com/wesdegroot/tvOS.js/issues/1)
 
