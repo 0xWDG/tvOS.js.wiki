@@ -9,7 +9,21 @@
 
 ### Example code:
 
-    ....
+    evaluateScripts(['http://localhost:9001/tvOS.js'], function (success) {
+      if (success) {
+        //
+        // Show loading indicator with custom text ('Booting')...
+        tvOS.showLoadingIndicator('Booting')
+        //
+        // Timer!
+        setTimeout(function () {
+          // Remove Loading indicator...
+          tvOS.removeLoadingIndicator()
+        }, 3000)
+      } else {
+        console.log('Missing it all!')
+      }
+    })
     
 ### Discussion
 
