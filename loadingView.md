@@ -1,5 +1,5 @@
-# `tvOS.showLoadingIndicator(...)`
-# `tvOS.removeLoadingIndicator()`
+## `tvOS.showLoadingIndicator(...)`
+## `tvOS.removeLoadingIndicator()`
 
 <br>
 ### Example (gif)
