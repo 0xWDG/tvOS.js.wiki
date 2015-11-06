@@ -2,7 +2,7 @@
 ### Example (gif)
 
 
-![listView](https://cdn.rawgit.com/wesdegroot/tvOS.js/master/tvOS.wiki-data/listView.gif)
+![listView](https://rawgit.com/wesdegroot/tvOS.js/master/tvOS.wiki-data/listView.gif)
 
 ### Example code:
 
