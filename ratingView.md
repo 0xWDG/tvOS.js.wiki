@@ -21,5 +21,5 @@
 
 ### Discussion
 
-Go to: [issues/5](https://github.com/wesdegroot/tvOS.js/issues/5)
+Go to: [issues/6](https://github.com/wesdegroot/tvOS.js/issues/6)
 
