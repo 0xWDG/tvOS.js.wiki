@@ -73,5 +73,5 @@
 
 ### Discussion
 
-Go to: [issues/1](https://github.com/wesdegroot/tvOS.js/issues/1)
+Go to: [issues/4](https://github.com/wesdegroot/tvOS.js/issues/4)
 
