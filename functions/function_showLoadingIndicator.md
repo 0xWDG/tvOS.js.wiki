@@ -4,7 +4,7 @@ Show a loading indicator
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>[string]</td><td>text</td><td>loading text</td><td>Required</td></tr><tr><td>[string]</td><td>presentation</td><td>last presentation</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>[text]</td><td>loading text</td><td>Optional</td></tr><tr><td>string</td><td>[presentation]</td><td>last presentation</td><td>Optional</td></tr></table>
 
 ## Example
 
