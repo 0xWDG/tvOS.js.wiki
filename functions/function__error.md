@@ -8,10 +8,6 @@ create a nice error
 
 Please do **not** use
 
-## Parameters
-
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table>
-
 ## Example
 
 `tvOS._error()`

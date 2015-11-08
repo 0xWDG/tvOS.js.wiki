@@ -2,10 +2,6 @@
 
 to dismiss a view
 
-## Parameters
-
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table>
-
 ## Example
 
 `tvOS.dismiss()`

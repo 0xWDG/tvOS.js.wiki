@@ -105,7 +105,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$paramList .= '</table>';
 
 	// @param list.
-	if (strlen($paramList) > (7 + 8))
+	if (strlen($paramList) > (79 + 8))
 		$wiki .= "## Parameters\r\n\r\n" . $paramList . "\r\n\r\n";
 
 	// @example
