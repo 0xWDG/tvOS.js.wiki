@@ -18,48 +18,6 @@ preg_match_all("#/\*[^*]*\*+([^/][^*]*\*+)*/#", $file, $comtest);
 // Get the function definitions
 preg_match_all("#(.*)\: function\s?\((.*)?\)#", $file, $rettest); // With extra '  '
 
-/**
-  * someFunction
-  *
-  * someFunction Description
-  *
-  * @internal
-  * @deprecated
-  * @removed v0.0.2
-  * @param string title the title of your someFunction
-  * @param string subtitle the subtitle of your someFunction
-  * @param string text the text of your someFunction
-  * @param string image the image of your someFunction
-  * @param array list the list (see example)
-  * @param array buttons the buttons (see example)
-  * @example tvOS.someFunction(title, subtitle, text, image, items, buttons)
-  */
-/*
-# Function _error
-
-#### ⛔️ `_._error(functionname, message)`
-<br /><br /> Internal use for error.<br /> Please do use if your plugin is for public domain and a pull request is done<br /> See [wiki/Module Developers](https://github.com/wesdegroot/_.js/wiki/Developers_Module) for more information.<br /><br>
-
-## Internal Function!
-⛔️ Please do **not** use for plugins!
-
-<br>
-
-#### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table><br>
-
-#### Example:
-`     _.error('Functionname', 'Message')`<br><br>`     _.error('#MyModule#MyFunction', 'Message')`<br><br>
-
-<br>
-
-#### Returns:
-null
-
-<br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
-*/
-
 function fullText ( $fromArray, $start )
 {
 	$myTemp=null;
@@ -159,7 +117,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$functionlist .= "<tr><td>" .
 	                      $func_list .
 	                 "</td><td>" .
-	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/" . $func_list . "'>Documentation</a>" .
+	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/function_" . $func_list . "'>Documentation</a>" .
 	                 "</td></tr>";
 	file_put_contents('functions/function_' . translateFunction($rettest[0][$i]) . '.md', $wiki);
 }
