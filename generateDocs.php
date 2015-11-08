@@ -1,4 +1,9 @@
 <?php
+define('_new',      '💡');
+define('_todo',     '📝');
+define('_warning',  '⚠️' );
+define('_internal', '⛔️')
+define('_donotuse', '🚧');
 
 $wiki_file = 'tvOS.js-Function-list.md';
 $file      = '../Server/tvOS.js';
@@ -55,6 +60,12 @@ null
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
 */
 
+function tvOSFunction($func_name) {
+	$ret = translateFunction($functionname)
+	$ret .= "(" . explode("(", $func_name)[1];
+	return "tvOS." . $ret;
+}
+
 function translateFunction($func_name) {
 	//CompilationView: function (title, subtitle, text, image, items, buttons)
 	$ret = explode(":", $func_name)[0];
@@ -63,16 +74,11 @@ function translateFunction($func_name) {
 }
 
 for ($i = 0; $i < sizeof($rettest[0]); $i++) {
-	$func_list     = translateFunction($rettest[0][$i]);
-	$functionlist .= "<tr><td>" .
-	                      $func_list .
-	                 "</td><td>" .
-	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/" . $func_list . "'>Documentation</a>" .
-	                 "</td></tr>";
-
 	echo "\n---------\n";
 	echo "Func Found:\n";
 	echo translateFunction($rettest[0][$i]);
+	echo "\nTVOS: Func Found:\n";
+	echo tvOSFunction($rettest[0][$i]);
 	echo "\nComments:\n";
 	echo $comtest[0][$i];
 	echo "\n---------\n";
@@ -80,7 +86,16 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$explode_comments = explode("\n", $comtest[0][$i]);
 	for ($c = 0; $c < sizeof(explode_comments); $c++) {
 		// .. Parse //
+
 	}
+
+
+	$func_list     = translateFunction($rettest[0][$i]);
+	$functionlist .= "<tr><td>" .
+	                      $func_list .
+	                 "</td><td>" .
+	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/" . $func_list . "'>Documentation</a>" .
+	                 "</td></tr>";
 
 }
 
