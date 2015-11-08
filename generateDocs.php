@@ -114,9 +114,9 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 
 
 	$func_list                     = translateFunction($rettest[0][$i]);
-	if ($isInternal)       $myFunc = _internal . ' ' . func_list;
-	elseif ($isNew)        $myFunc = _new .      ' ' . func_list;
-	elseif ($isDeprecated) $myFunc = _warning .  ' ' . func_list;
+	if ($isInternal)       $myFunc = _internal . ' ' . $func_list;
+	elseif ($isNew)        $myFunc = _new .      ' ' . $func_list;
+	elseif ($isDeprecated) $myFunc = _warning .  ' ' . $func_list;
 	else                   $myFunc = $func_list;
 	$functionlist .= "<tr><td>" .
 	                      $myFunc .
