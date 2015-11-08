@@ -10,7 +10,7 @@ $file      = '../Server/tvOS.js';
 
 $file      = file_get_contents($file);
 
-$functionlist = "# NOT DONE!\n\n<table>";
+$functionlist = "<table>";
 
 // Get the comments (yes)
 preg_match_all("#/\*[^*]*\*+([^/][^*]*\*+)*/#", $file, $comtest);
