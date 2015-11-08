@@ -113,9 +113,13 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$wiki .= "<br><br>\r\n\r\n[Back to function list](https://github.com/wesdegroot/tvOS.js/wiki/tvOS.js-Function-list)";
 
 
-	$func_list     = translateFunction($rettest[0][$i]);
+	$func_list                     = translateFunction($rettest[0][$i]);
+	if ($isInternal)       $myFunc = _internal . ' ' . func_list;
+	elseif ($isNew)        $myFunc = _new .      ' ' . func_list;
+	elseif ($isDeprecated) $myFunc = _warning .  ' ' . func_list;
+	else                   $myFunc = $func_list;
 	$functionlist .= "<tr><td>" .
-	                      $func_list .
+	                      $myFunc .
 	                 "</td><td>" .
 	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/function_" . $func_list . "'>Documentation</a>" .
 	                 "</td></tr>";
