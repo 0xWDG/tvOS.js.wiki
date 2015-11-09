@@ -8,3 +8,4 @@ Examples:
 * [listView](https://github.com/wesdegroot/tvOS.js/wiki/listView)
 * [loadingView](https://github.com/wesdegroot/tvOS.js/wiki/loadingView)
 * [ratingView](https://github.com/wesdegroot/tvOS.js/wiki/ratingView)
+* [searchView](https://github.com/wesdegroot/tvOS.js/wiki/searchView)
