@@ -8,8 +8,8 @@ Please do **not** use
 
 ## Example
 
-`tvOS.removeOldDocument()
-`
+    tvOS.removeOldDocument()
+
 
 <br><br>
 

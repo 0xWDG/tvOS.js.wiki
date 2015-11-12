@@ -8,8 +8,8 @@ go to location
 
 ## Example
 
-`tvOS.location(url)
-`
+    tvOS.location(url)
+
 
 <br><br>
 

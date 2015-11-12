@@ -4,8 +4,8 @@ Reload the app
 
 ## Example
 
-`tvOS.reload()
-`
+    tvOS.reload()
+
 
 <br><br>
 

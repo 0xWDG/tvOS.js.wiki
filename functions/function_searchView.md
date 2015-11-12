@@ -8,8 +8,8 @@ create a nice searchView (with support of objects)
 
 ## Example
 
-`tvOS.searchView(search, results, items, callback_on_search, callback_on_select)
-`
+    tvOS.searchView(search, results, items, callback_on_search, callback_on_select)
+
 
 <br><br>
 

@@ -4,8 +4,8 @@ Remove the loading indicator
 
 ## Example
 
-`tvOS.removeLoadingIndicator()
-`
+    tvOS.removeLoadingIndicator()
+
 
 <br><br>
 

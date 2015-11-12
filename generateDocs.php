@@ -71,7 +71,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 				$isDeprecated = true;
 			}
 			if (startsWith('@example', $tStr)) {
-				$example .= fullText($extra, 2) . PHP_EOL;
+				$example .= '    ' . fullText($extra, 2) . PHP_EOL;
 			}
 			if (startsWith('@param', $tStr)) {
 				//             0     1      2      3   4       5     6
@@ -110,7 +110,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 		$wiki .= "## Parameters\r\n\r\n" . $paramList . "\r\n\r\n";
 
 	// @example
-	$wiki .= "## Example\r\n\r\n`" . $example . "`\r\n\r\n";
+	$wiki .= "## Example\r\n\r\n" . $example . "\r\n\r\n";
 
 	$wiki .= "<br><br>\r\n\r\n[Back to function list](https://github.com/wesdegroot/tvOS.js/wiki/tvOS.js-Function-list)";
 

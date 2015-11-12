@@ -8,8 +8,8 @@ Show a loading indicator
 
 ## Example
 
-`tvOS.showLoadingIndicator(text, presentation)
-`
+    tvOS.showLoadingIndicator(text, presentation)
+
 
 <br><br>
 

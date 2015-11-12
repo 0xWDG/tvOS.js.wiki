@@ -14,8 +14,8 @@ Please do **not** use
 
 ## Example
 
-`tvOS.load(event)
-`
+    tvOS.load(event)
+
 
 <br><br>
 

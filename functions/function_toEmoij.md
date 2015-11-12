@@ -8,8 +8,8 @@ make a string shine!
 
 ## Example
 
-`tvOS.toEmoij(str)
-`
+    tvOS.toEmoij(str)
+
 
 <br><br>
 
