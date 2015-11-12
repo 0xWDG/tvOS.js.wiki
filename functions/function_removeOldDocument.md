@@ -8,7 +8,7 @@ Please do **not** use
 
 ## Example
 
-`tvOS.removeOldDocument()`
+`tvOS.alert('Update Avable', 'Update now', ['Yes', 'No'], function (e) { console.log('Clicked: ' + event) })tvOS.removeOldDocument()`
 
 <br><br>
 

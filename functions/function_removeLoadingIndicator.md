@@ -4,7 +4,7 @@ Remove the loading indicator
 
 ## Example
 
-`tvOS.removeLoadingIndicator()`
+`tvOS.alert('Update Avable', 'Update now', ['Yes', 'No'], function (e) { console.log('Clicked: ' + event) })tvOS.removeOldDocument()tvOS.reload()tvOS.makeDocument(xmlString)tvOS.showLoadingIndicator(text, presentation)tvOS.removeLoadingIndicator()`
 
 <br><br>
 

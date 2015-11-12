@@ -8,7 +8,7 @@ make Document with resource
 
 ## Example
 
-`tvOS.makeDocument(xmlString)`
+`tvOS.alert('Update Avable', 'Update now', ['Yes', 'No'], function (e) { console.log('Clicked: ' + event) })tvOS.removeOldDocument()tvOS.reload()tvOS.makeDocument(xmlString)`
 
 <br><br>
 

@@ -4,7 +4,7 @@ Reload the app
 
 ## Example
 
-`tvOS.reload()`
+`tvOS.alert('Update Avable', 'Update now', ['Yes', 'No'], function (e) { console.log('Clicked: ' + event) })tvOS.removeOldDocument()tvOS.reload()`
 
 <br><br>
 
