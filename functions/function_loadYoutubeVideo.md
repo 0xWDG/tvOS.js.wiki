@@ -8,7 +8,7 @@ get the mp4 URL of a youtube video
 
 ## Example
 
-`tvOS.loadYoutubeVideo(videoID, function (video) { console.log('Video url=' + video) })`
+`})`
 
 <br><br>
 
