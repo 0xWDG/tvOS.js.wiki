@@ -51,6 +51,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$isWarning    = false;
 	$isToDo       = false;
 	$aWiki        = '';
+	$example      = '';
 	$paramList    = '<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr>';
 
 	$explode_comments = explode("\n", $comtest[0][$i]);
