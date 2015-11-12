@@ -7,7 +7,7 @@
 ### Example code:
 *please note, the loading screen is removed in this example*
 
-    evaluateScripts(['http://localhost:9001/tvOS.js'], function (success) {
+    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         //
         // Display a cool alert :)

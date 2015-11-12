@@ -1,7 +1,7 @@
 # YouTube (Beta)
 
 ### Example:
-    evaluateScripts(['http://localhost:9001/tvOS.js'], function (success) {
+    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         tvOS.loadYoutubeVideo('JfG__VEF2yg', function (video) {
           var player = new Player()

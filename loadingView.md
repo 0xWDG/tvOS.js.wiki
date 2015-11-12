@@ -9,7 +9,7 @@
 
 ### Example code:
 
-    evaluateScripts(['http://localhost:9001/tvOS.js'], function (success) {
+    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         //
         // Show loading indicator with custom text ('Booting')...
