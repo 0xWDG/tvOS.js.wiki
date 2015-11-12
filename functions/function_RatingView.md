@@ -8,7 +8,9 @@ create a nice RatingView (with support of objects)
 
 ## Example
 
-    tvOS.RatingView(title, rating, callback)
+    tvOS.RatingView(title, rating, function (clicked) {
+      console.log('Clicked on ' + clicked) // Does not work (yet)!
+    })
 
 
 <br><br>
