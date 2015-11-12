@@ -8,7 +8,8 @@ create a nice listView (with support of objects)
 
 ## Example
 
-`tvOS.listView(title, list, banner)`
+`tvOS.listView(title, list, banner)
+`
 
 <br><br>
 

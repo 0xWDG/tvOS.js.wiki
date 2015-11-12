@@ -8,7 +8,8 @@ to console.log (with support of objects)
 
 ## Example
 
-`tvOS.log(object)`
+`tvOS.log(object)
+`
 
 <br><br>
 

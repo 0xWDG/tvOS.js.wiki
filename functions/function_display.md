@@ -8,7 +8,8 @@ to display a view
 
 ## Example
 
-`tvOS.display(view)`
+`tvOS.display(view)
+`
 
 <br><br>
 

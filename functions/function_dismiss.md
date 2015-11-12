@@ -4,7 +4,8 @@ to dismiss a view
 
 ## Example
 
-`tvOS.dismiss()`
+`tvOS.dismiss()
+`
 
 <br><br>
 

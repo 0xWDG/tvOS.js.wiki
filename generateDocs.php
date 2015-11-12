@@ -71,7 +71,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 				$isDeprecated = true;
 			}
 			if (startsWith('@example', $tStr)) {
-				$example .= fullText($extra, 2);
+				$example .= fullText($extra, 2) . PHP_EOL;
 			}
 			if (startsWith('@param', $tStr)) {
 				//             0     1      2      3   4       5     6

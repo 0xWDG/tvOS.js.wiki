@@ -8,7 +8,8 @@ make a string safe!
 
 ## Example
 
-`tvOS.safeString(str)`
+`tvOS.safeString(str)
+`
 
 <br><br>
 

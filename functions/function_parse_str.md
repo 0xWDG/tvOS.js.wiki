@@ -14,7 +14,8 @@ Please do **not** use
 
 ## Example
 
-`tvOS.parse_str(str, array)`
+`tvOS.parse_str(str, array)
+`
 
 <br><br>
 

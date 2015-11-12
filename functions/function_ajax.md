@@ -8,7 +8,8 @@ Load a page
 
 ## Example
 
-`tvOS.ajax(url, method, callback)`
+`tvOS.ajax(url, method, callback)
+`
 
 <br><br>
 

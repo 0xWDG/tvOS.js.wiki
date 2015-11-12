@@ -8,7 +8,8 @@ create a nice RatingView (with support of objects)
 
 ## Example
 
-`tvOS.RatingView(title, rating, callback)`
+`tvOS.RatingView(title, rating, callback)
+`
 
 <br><br>
 

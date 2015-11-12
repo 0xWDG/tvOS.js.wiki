@@ -8,7 +8,8 @@ make Document with resource
 
 ## Example
 
-`tvOS.makeDocument(xmlString)`
+`tvOS.makeDocument(xmlString)
+`
 
 <br><br>
 
