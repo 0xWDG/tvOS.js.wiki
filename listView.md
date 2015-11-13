@@ -2,11 +2,11 @@
 ### Example (gif)
 
 
-![listView](https://rawgit.com/wesdegroot/tvOS.js/master/tvOS.wiki-data/listView.gif)
+![listView](https://rawgit.com/wdg/tvOS.js/master/tvOS.wiki-data/listView.gif)
 
 ### Example code:
 
-    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
+    evaluateScripts(['https://wdg.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         var myArray = []
     
@@ -57,5 +57,5 @@
 
 ### Discussion
 
-Go to: [issues/1](https://github.com/wesdegroot/tvOS.js/issues/1)
+Go to: [issues/1](https://github.com/wdg/tvOS.js/issues/1)
 

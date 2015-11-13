@@ -15,4 +15,4 @@ get the mp4 URL of a youtube video
 
 <br><br>
 
-[Back to function list](https://github.com/wesdegroot/tvOS.js/wiki/tvOS.js-Function-list)
+[Back to function list](https://github.com/wdg/tvOS.js/wiki/tvOS.js-Function-list)

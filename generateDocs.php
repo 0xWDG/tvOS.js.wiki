@@ -112,7 +112,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	// @example
 	$wiki .= "## Example\r\n\r\n" . $example . "\r\n\r\n";
 
-	$wiki .= "<br><br>\r\n\r\n[Back to function list](https://github.com/wesdegroot/tvOS.js/wiki/tvOS.js-Function-list)";
+	$wiki .= "<br><br>\r\n\r\n[Back to function list](https://github.com/wdg/tvOS.js/wiki/tvOS.js-Function-list)";
 
 
 	$func_list                     = translateFunction($rettest[0][$i]);
@@ -123,7 +123,7 @@ for ($i = 0; $i < sizeof($rettest[0]); $i++) {
 	$functionlist .= "<tr><td>" .
 	                      $myFunc .
 	                 "</td><td>" .
-	                      "<a href='https://github.com/wesdegroot/tvOS.js/wiki/function_" . $func_list . "'>Documentation</a>" .
+	                      "<a href='https://github.com/wdg/tvOS.js/wiki/function_" . $func_list . "'>Documentation</a>" .
 	                 "</td></tr>";
 	file_put_contents('functions/function_' . translateFunction($rettest[0][$i]) . '.md', $wiki);
 }

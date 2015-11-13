@@ -5,11 +5,11 @@
 ### Example (gif)
 
 
-![listView](https://rawgit.com/wesdegroot/tvOS.js/master/tvOS.wiki-data/alertView.gif)
+![listView](https://rawgit.com/wdg/tvOS.js/master/tvOS.wiki-data/alertView.gif)
 
 ### Example code:
 
-    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
+    evaluateScripts(['https://wdg.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         //
         // Show loading indicator with custom text ('Booting')...
@@ -27,5 +27,5 @@
     
 ### Discussion
 
-Go to: [issues/3](https://github.com/wesdegroot/tvOS.js/issues/3)
+Go to: [issues/3](https://github.com/wdg/tvOS.js/issues/3)
 

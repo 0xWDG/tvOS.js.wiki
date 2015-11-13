@@ -2,11 +2,11 @@
 ### Example (gif)
 
 
-![searchView](https://rawgit.com/wesdegroot/tvOS.js/master/tvOS.wiki-data/searchView.gif)
+![searchView](https://rawgit.com/wdg/tvOS.js/master/tvOS.wiki-data/searchView.gif)
 
 ### Example code:
 
-    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
+    evaluateScripts(['https://wdg.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         var myArray = []
     
@@ -31,7 +31,7 @@
         }, function (e) {
           console.log('Clicked: ' + e)
           if (e === 'test 2') {
-            tvOS.location('https://wesdegroot.github.io/tvOS.js/index.js')
+            tvOS.location('https://wdg.github.io/tvOS.js/index.js')
           }
         })
       } else {
@@ -41,5 +41,5 @@
 
 ### Discussion
 
-Go to: [issues/7](https://github.com/wesdegroot/tvOS.js/issues/7)
+Go to: [issues/7](https://github.com/wdg/tvOS.js/issues/7)
 

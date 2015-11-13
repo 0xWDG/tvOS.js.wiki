@@ -1,7 +1,7 @@
 # YouTube (Beta)
 
 ### Example:
-    evaluateScripts(['https://wesdegroot.github.io/tvOS.js/tvOS.js'], function (success) {
+    evaluateScripts(['https://wdg.github.io/tvOS.js/tvOS.js'], function (success) {
       if (success) {
         tvOS.loadYoutubeVideo('JfG__VEF2yg', function (video) {
           var player = new Player()
@@ -17,4 +17,4 @@
     })
 
 ### Discussion & Issues:
-Please see: [This](https://github.com/wesdegroot/tvOS.js/issues/8) (Open issues: **1**)
+Please see: [This](https://github.com/wdg/tvOS.js/issues/8) (Open issues: **1**)
