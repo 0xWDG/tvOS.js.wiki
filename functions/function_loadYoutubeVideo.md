@@ -1,4 +1,4 @@
-# tvOS.loadYoutubeVideo(videoID, callback)
+# tvOS.loadYouTubeVideo(videoID, callback)
 
 get the mp4 URL of a youtube video
 
