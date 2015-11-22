@@ -12,7 +12,7 @@
           player.present()
         })
       } else {
-        console.log('Missing it all!')
+        console.log('Missing required files!')
       }
     })
 
