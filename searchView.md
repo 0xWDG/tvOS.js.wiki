@@ -2,7 +2,7 @@
 ### Example (gif)
 
 
-![searchView](https://rawgit.com/wdg/tvOS.js/master/tvOS.wiki-data/searchView.gif)
+![searchView](https://rawgit.com/wdg/tvOS.js/tvOS.wiki-data/searchView.gif)
 
 ### Example code:
 
