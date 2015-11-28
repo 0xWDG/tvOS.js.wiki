@@ -8,7 +8,7 @@ create a nice CompilationView (with support of objects)
 
 ## Example
 
-    tvOS.Compilation(title, subtitle, text, image, items, buttons)
+    tvOS.CompilationView(title, subtitle, text, image, items, buttons)
 
 
 <br><br>
