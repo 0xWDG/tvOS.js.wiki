@@ -1,14 +1,16 @@
 # tvOS.translate(string)
 
-Check if there is a translation for the string!
+get the mp4 URL of a youtube video
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>string</td><td>the string to translate</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>videoID</td><td>the video ID</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>Callback</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.translate(string)
+    tvOS.loadYoutubeVideo(videoID, function (video) {
+      console.log('Video url=' + video)
+    })
 
 
 <br><br>

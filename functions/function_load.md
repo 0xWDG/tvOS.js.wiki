@@ -1,20 +1,14 @@
-# ⛔️ tvOS.load(event)
+# tvOS.load(event)
 
-internal function, do not use
-
-loads the target of a 'listView'
-
-## Internal function
-
-Please do **not** use
+create a nice listView (with support of objects)
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>event</td><td>the event</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>the title of your listView</td><td>Required</td></tr><tr><td>array</td><td>list</td><td>the list (see example)</td><td>Required</td></tr><tr><td>string</td><td>[banner]</td><td>full url for banner (optional)</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.load(event)
+    tvOS.listView(title, list, banner)
 
 
 <br><br>

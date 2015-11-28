@@ -1,10 +1,10 @@
 # tvOS.removeLoadingIndicator()
 
-Remove the loading indicator
+to dismiss a view
 
 ## Example
 
-    tvOS.removeLoadingIndicator()
+    tvOS.dismiss()
 
 
 <br><br>

@@ -1,14 +1,14 @@
 # tvOS.removeHTML(str)
 
-remove all the HTML.
+Empty function to get no pase errors for ES-Lint
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>str</td><td>the string with HTML</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>function</td><td>[...]</td><td>funstions</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.removeHTML(str)
+    tvOS.makeDocument(function () {})
 
 
 <br><br>

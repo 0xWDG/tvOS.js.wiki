@@ -1,14 +1,10 @@
 # tvOS.dummy()
 
-Empty function to get no pase errors for ES-Lint
-
-## Parameters
-
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>function</td><td>[...]</td><td>funstions</td><td>Optional</td></tr></table>
+Remove the loading indicator
 
 ## Example
 
-    tvOS.makeDocument(function () {})
+    tvOS.removeLoadingIndicator()
 
 
 <br><br>

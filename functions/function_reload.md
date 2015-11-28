@@ -1,10 +1,14 @@
 # tvOS.reload()
 
-Reload the app
+make Document with resource
+
+## Parameters
+
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>resource</td><td>the resource</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.reload()
+    tvOS.makeDocument(xmlString)
 
 
 <br><br>

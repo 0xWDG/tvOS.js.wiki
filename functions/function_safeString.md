@@ -1,14 +1,20 @@
-# tvOS.safeString(str)
+# ⛔️ tvOS.safeString(str)
 
-make a string safe!
+Please do not use, this is a internal function
+
+create a nice error
+
+## Internal function
+
+Please do **not** use
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>str</td><td>the unsafe string</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>[func]</td><td>error for (login, etc)</td><td>Optional</td></tr><tr><td>string</td><td>[description]</td><td>the description</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.safeString(str)
+    tvOS._error(func, description)
 
 
 <br><br>
