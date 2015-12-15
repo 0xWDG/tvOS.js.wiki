@@ -1,14 +1,14 @@
-# tvOS.removeOldDocument()
+# ⛔️ tvOS.removeOldDocument()
 
-remove all the HTML.
+Removes the old document
 
-## Parameters
+## Internal function
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>str</td><td>the string with HTML</td><td>Required</td></tr></table>
+Please do **not** use
 
 ## Example
 
-    tvOS.removeHTML(str)
+    tvOS.removeOldDocument()
 
 
 <br><br>

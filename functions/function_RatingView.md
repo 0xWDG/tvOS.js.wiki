@@ -1,14 +1,16 @@
 # tvOS.RatingView(title, rating, callback)
 
-create a nice CompilationView (with support of objects)
+create a nice RatingView (with support of objects)
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>the title of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>subtitle</td><td>the subtitle of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>text</td><td>the text of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>image</td><td>the image of your CompilationView</td><td>Required</td></tr><tr><td>array</td><td>list</td><td>the list (see example)</td><td>Required</td></tr><tr><td>array</td><td>[buttons]</td><td>the buttons (see example)</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>the title of your RatingView</td><td>Required</td></tr><tr><td>string</td><td>rating</td><td>the default/averange rating</td><td>Required</td></tr><tr><td>string</td><td>[callback]</td><td>function to relay on (Does not work)</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.CompilationView(title, subtitle, text, image, items, buttons)
+    tvOS.RatingView(title, rating, function (clicked) {
+      console.log('Clicked on ' + clicked) // Does not work (yet)!
+    })
 
 
 <br><br>

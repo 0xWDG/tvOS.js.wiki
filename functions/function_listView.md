@@ -1,14 +1,14 @@
 # tvOS.listView(title, list, banner, height, width)
 
-Parse a RSS URL
+create a nice listView (with support of objects)
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>the url to parse</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>the function to call back to</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>the title of your listView</td><td>Required</td></tr><tr><td>array</td><td>list</td><td>the list (see example)</td><td>Required</td></tr><tr><td>string</td><td>[banner]</td><td>full url for banner (optional)</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.parseRSS(url, callback)
+    tvOS.listView(title, list, banner)
 
 
 <br><br>

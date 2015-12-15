@@ -1,18 +1,20 @@
-# tvOS.parse_str(str, array)
+# ⛔️ tvOS.parse_str(str, array)
 
-a login form!
+Please do not use, this is a internal function
+
+String to array (like PHP's parse_str(...))
+
+## Internal function
+
+Please do **not** use
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>title of the login screen</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>Callback</td><td>Required</td></tr><tr><td>string</td><td>text</td><td>button text</td><td>Required</td></tr><tr><td>string</td><td>[image]</td><td>show a image?</td><td>Optional</td></tr><tr><td>function</td><td>[callback_register]</td><td>register callback action</td><td>Optional</td></tr><tr><td>string</td><td>[register]</td><td>register button text (empty=none)</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr><tr><td>array</td><td>array</td><td>the returning array</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.xx('Please login', function (data) {
-      console.log(data)
-    }, 'Login', '', function (register_email) {
-      console.log(register_email)
-    }, 'Register') // Example with Register (no image)
+    tvOS.parse_str(str, array)
 
 
 <br><br>

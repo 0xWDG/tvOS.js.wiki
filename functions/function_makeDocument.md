@@ -1,14 +1,14 @@
 # tvOS.makeDocument(resource)
 
-Show a loading indicator
+make Document with resource
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>[text]</td><td>loading text</td><td>Optional</td></tr><tr><td>string</td><td>[presentation]</td><td>last presentation</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>resource</td><td>the resource</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.showLoadingIndicator(text, presentation)
+    tvOS.makeDocument(xmlString)
 
 
 <br><br>

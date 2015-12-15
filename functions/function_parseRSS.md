@@ -1,14 +1,14 @@
 # tvOS.parseRSS(url, callback)
 
-create a nice CompilationView (with support of objects)
+Parse a RSS URL
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>title</td><td>the title of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>subtitle</td><td>the subtitle of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>text</td><td>the text of your CompilationView</td><td>Required</td></tr><tr><td>string</td><td>image</td><td>the image of your CompilationView</td><td>Required</td></tr><tr><td>array</td><td>list</td><td>the list (see example)</td><td>Required</td></tr><tr><td>array</td><td>[buttons]</td><td>the buttons (see example)</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>the url to parse</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>the function to call back to</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.Compilation(title, subtitle, text, image, items, buttons)
+    tvOS.parseRSS(url, callback)
 
 
 <br><br>

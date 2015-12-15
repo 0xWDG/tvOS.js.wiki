@@ -1,20 +1,14 @@
-# ⛔️ tvOS.log(object)
+# tvOS.log(object)
 
-internal function, do not use
-
-loads the target of a 'listView'
-
-## Internal function
-
-Please do **not** use
+to console.log (with support of objects)
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>event</td><td>the event</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>mixed</td><td>object</td><td>the object you want to parse</td><td>Required</td></tr></table>
 
 ## Example
 
-    tvOS.load(event)
+    tvOS.log(object)
 
 
 <br><br>

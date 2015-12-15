@@ -2,7 +2,7 @@
 
 Please do not use, this is a internal function
 
-String to array (like PHP's parse_str(...))
+create a nice error
 
 ## Internal function
 
@@ -10,11 +10,11 @@ Please do **not** use
 
 ## Parameters
 
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr><tr><td>array</td><td>array</td><td>the returning array</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>[func]</td><td>error for (login, etc)</td><td>Optional</td></tr><tr><td>string</td><td>[description]</td><td>the description</td><td>Optional</td></tr></table>
 
 ## Example
 
-    tvOS.parse_str(str, array)
+    tvOS._error(func, description)
 
 
 <br><br>
