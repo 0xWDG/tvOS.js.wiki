@@ -8,7 +8,7 @@ a login form!
 
 ## Example
 
-    tvOS.xx('Please login', function (data) {
+    tvOS.login('Please login', function (data) {
       console.log(data)
     }, 'Login', '', function (register_email) {
       console.log(register_email)
